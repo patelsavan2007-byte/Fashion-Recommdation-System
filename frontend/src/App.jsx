@@ -5,7 +5,7 @@ import SmartSize from './pages/SmartSize'
 import Profile from './pages/Profile'
 import Login from './pages/Login'
 import GetRecommendation from './pages/GetRecommendation'
-import { AuthProvider, useAuth } from './context/AuthContext'
+import { AuthProvider } from './context/AuthContext'
 import AuthGuard from './components/Auth/AuthGuard'
 
 function App() {
